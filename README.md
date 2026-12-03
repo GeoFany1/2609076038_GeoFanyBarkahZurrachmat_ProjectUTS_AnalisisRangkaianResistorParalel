@@ -89,6 +89,6 @@ Program: AnalisisParalel.java — Analisis Pembagi Arus dan Resistansi Ekuivalen
 77.	Tutup Scanner (sc.close()).
 78.	Selesai.
 
-**Flowchart**
+**Flowchart Program Analisis Rangkaian Resistor Paralel**
 
 <img width="2849" height="3532" alt="Flowchart UTS Alpro" src="https://github.com/user-attachments/assets/301b628d-ffdc-4640-88c3-2aa2a4db2108" />
