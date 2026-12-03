@@ -1,0 +1,2 @@
+# 2609076038_GeoFanyBarkahZurrachmat_ProjectUTS_AnalisisRangkaianResistorParalel
+Project UTS Algoritma dan Pemrograman Teknik Elektro
